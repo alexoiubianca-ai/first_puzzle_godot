@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://cwhsj2k44sxl2"]
+
+[ext_resource type="Script" uid="uid://dsqfp1lr1cp4b" path="res://meniu_pauza.gd" id="1_4q6w1"]
+[ext_resource type="Texture2D" uid="uid://mduc6mx4ljrf" path="res://fundalPuzzle.png" id="2_wsyp5"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3kkqx"]
+texture = ExtResource("2_wsyp5")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ohts3"]
+bg_color = Color(0.863678, 0.6610221, 0.8487025, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 5
+shadow_offset = Vector2(0, 3.41)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wsyp5"]
+bg_color = Color(0.4006181, 0.27856985, 0.4160965, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3kkqx"]
+bg_color = Color(0.7382639, 0.56481194, 0.7383051, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="MeniuPauza" type="Control" unique_id=1852635558]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4q6w1")
+
+[node name="Butoane" type="Panel" parent="." unique_id=179358405]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_3kkqx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=515938298]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -218.0
+offset_top = -144.0
+offset_right = 218.0
+offset_bottom = 144.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="continue" type="Button" parent="VBoxContainer" unique_id=1360968312]
+process_mode = 3
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohts3")
+text = "Continuă"
+
+[node name="newGame" type="Button" parent="VBoxContainer" unique_id=1749722075]
+process_mode = 3
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohts3")
+text = "Joc nou"
+
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=260026009]
+process_mode = 3
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohts3")
+text = "Opțiuni"
+
+[node name="exit" type="Button" parent="VBoxContainer" unique_id=1310111121]
+process_mode = 3
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ohts3")
+text = "Ieșire"
+
+[node name="CheckButton" type="CheckButton" parent="VBoxContainer" unique_id=145680323]
+layout_mode = 2
+
+[node name="PopupOptions" type="Panel" parent="." unique_id=830994453]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25800002
+anchor_top = 0.224
+anchor_right = 0.74200004
+anchor_bottom = 0.72800004
+offset_left = -0.21600342
+offset_top = 107.84799
+offset_right = 0.21594238
+offset_bottom = -114.74402
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wsyp5")
+
+[node name="Label" type="Label" parent="PopupOptions" unique_id=1001241632]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.874
+anchor_right = 1.0
+offset_left = 7.0
+offset_top = 3.8960037
+offset_right = -2.0
+offset_bottom = -2.0
+theme_override_font_sizes/font_size = 58
+text = "Alege modul de joc:"
+
+[node name="VBoxContainer" type="HBoxContainer" parent="PopupOptions" unique_id=1000428003]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.019000001
+anchor_right = 1.0
+anchor_bottom = 0.98100007
+offset_top = 0.02399993
+offset_bottom = -0.024009705
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="cutimp" type="Button" parent="PopupOptions/VBoxContainer" unique_id=298297933]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_3kkqx")
+text = "Cu timp"
+
+[node name="faratimp" type="Button" parent="PopupOptions/VBoxContainer" unique_id=423548162]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_3kkqx")
+text = "Fără timp"
+
+[connection signal="pressed" from="VBoxContainer/continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="VBoxContainer/newGame" to="." method="_on_new_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="PopupOptions/VBoxContainer/cutimp" to="." method="_on_cutimp_pressed"]
+[connection signal="pressed" from="PopupOptions/VBoxContainer/faratimp" to="." method="_on_faratimp_pressed"]

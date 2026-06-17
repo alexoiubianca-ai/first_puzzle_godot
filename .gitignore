@@ -1,0 +1,13 @@
+# Godot-specific ignores
+.godot/
+.import/
+export_presets.cfg
+
+# Mono/C# specific ignores (dacă folosești C#)
+.mono/
+data_*/
+mono_crash_*
+
+# System ignores
+.DS_Store
+Thumbs.db

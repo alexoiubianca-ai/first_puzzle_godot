@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bsmadd8gmhf7"]
+
+[ext_resource type="Script" uid="uid://blymgidfdfw5d" path="res://piesa.gd" id="1_fi51e"]
+[ext_resource type="Texture2D" uid="uid://ckqnfx7mbxspl" path="res://piesePuzzle/1.jpg" id="1_jdq2s"]
+[ext_resource type="AudioStream" uid="uid://c7q4fero8yvik" path="res://532250__joshuapomeroy__snap-layered-09.wav" id="3_5jgso"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fi51e"]
+size = Vector2(423, 415.5)
+
+[node name="piesa" type="Area2D" unique_id=203595426]
+z_index = 10
+z_as_relative = false
+script = ExtResource("1_fi51e")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=856295767]
+shape = SubResource("RectangleShape2D_fi51e")
+
+[node name="1" type="Sprite2D" parent="." unique_id=1443487395]
+texture = ExtResource("1_jdq2s")
+
+[node name="SunetFixare" type="AudioStreamPlayer2D" parent="." unique_id=558394139]
+stream = ExtResource("3_5jgso")
+volume_db = -24.917
+attenuation = 0.0717939
